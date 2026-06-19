@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+outputs/*
+!outputs/.gitkeep
+.streamlit/secrets.toml
+chroma_store/
+chroma_store_test/
+uploaded_papers/
